@@ -153,8 +153,8 @@ neural-sdf-wgsl/
 
 ## 📜 License
 
-Apache License 2.0 © 2026 nff747. Open-sourced under the Apache License, Version 2.0.
+Apache License 2.0 © 2026 n1khy. Open-sourced under the Apache License, Version 2.0.
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*
