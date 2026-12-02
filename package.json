@@ -38,6 +38,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nff747/neural-sdf-wgsl.git"
+    "url": "git+https://github.com/n1khy/neural-sdf-wgsl.git"
   }
 }
