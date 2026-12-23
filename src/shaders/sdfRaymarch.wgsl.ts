@@ -5,8 +5,6 @@
 
 export const sdfRaymarchShader = /* wgsl */ `
 struct CameraParams {
-  viewMatrix: mat4x4<f32>,
-  invProjectionMatrix: mat4x4<f32>,
   cameraPos: vec4<f32>,
   lightPos: vec4<f32>,
   resolution: vec2<f32>,
@@ -67,7 +65,6 @@ fn calcNormal(p: vec3<f32>) -> vec3<f32> {
 // Over-relaxed sphere tracing: converges up to 3x faster than standard sphere tracing
 fn raymarch(ro: vec3<f32>, rd: vec3<f32>) -> vec3<f32> {
   var t = 0.01;
-  var candidate_error = 0.0;
   var omega = camera.omega;
   var hitMat = 0.0;
 
