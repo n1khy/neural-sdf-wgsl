@@ -2,8 +2,9 @@
   "name": "neural-sdf-wgsl",
   "version": "1.0.0",
   "description": "Real-Time Neural Signed Distance Field (SDF) Raymarcher & Dynamic CSG Boolean Engine in WebGPU / WGSL",
+  "type": "module",
   "main": "dist/index.js",
-  "module": "dist/index.mjs",
+  "module": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
@@ -25,7 +26,7 @@
     "soft-shadows",
     "procedural"
   ],
-  "author": "Lunar Paradox",
+  "author": "n1khy",
   "license": "Apache-2.0",
   "devDependencies": {
     "@types/node": "^22.0.0",

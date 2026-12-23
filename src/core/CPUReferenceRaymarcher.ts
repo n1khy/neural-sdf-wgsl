@@ -4,8 +4,8 @@
  * normal gradient estimators, and ambient occlusion for test environments without a physical GPU.
  */
 
-import { SDFMath } from '../utils/math';
-import { RaymarchConfig, RaymarchHit } from '../types';
+import { SDFMath } from '../utils/math.js';
+import { RaymarchConfig, RaymarchHit } from '../types/index.js';
 
 export class CPUReferenceRaymarcher {
   public static raymarch(

@@ -13,19 +13,22 @@ export type CSGOperationType =
 export interface SDFSphere {
   type: 'sphere';
   radius: number;
-  center: [number, number, number];
+  center?: [number, number, number];
+  position?: [number, number, number];
 }
 
 export interface SDFBox {
   type: 'box';
   halfExtents: [number, number, number];
   cornerRadius?: number;
+  position?: [number, number, number];
 }
 
 export interface SDFTorus {
   type: 'torus';
   majorRadius: number;
   minorRadius: number;
+  position?: [number, number, number];
 }
 
 export interface SDFGyroid {
@@ -33,6 +36,7 @@ export interface SDFGyroid {
   scale: number;
   thickness: number;
   bias: number;
+  position?: [number, number, number];
 }
 
 export type SDFPrimitive = SDFSphere | SDFBox | SDFTorus | SDFGyroid;

@@ -4,16 +4,15 @@
  * @packageDocumentation
  */
 
-export * from './types';
-export * from './utils/math';
-export * from './core/SDFScene';
-export * from './core/SDFRenderer';
-export * from './core/CPUReferenceRaymarcher';
-export * from './core/ThreeSDFMaterial';
+export * from './types/index.js';
+export * from './utils/math.js';
+export * from './core/SDFScene.js';
+export * from './core/SDFRenderer.js';
+export * from './core/CPUReferenceRaymarcher.js';
+export * from './core/ThreeSDFMaterial.js';
+export * from './utils/sdfPrimitives.js';
 
-
-export { sdfPrimitivesShader } from './shaders/sdfPrimitives.wgsl';
-export { sdfOperatorsShader } from './shaders/sdfOperators.wgsl';
-export { sdfNormalsShader } from './shaders/sdfNormals.wgsl';
-export { sdfRaymarchShader } from './shaders/sdfRaymarch.wgsl';
-export * from './utils/sdfPrimitives';
+export { sdfPrimitivesShader } from './shaders/sdfPrimitives.wgsl.js';
+export { sdfOperatorsShader } from './shaders/sdfOperators.wgsl.js';
+export { sdfNormalsShader } from './shaders/sdfNormals.wgsl.js';
+export { sdfRaymarchShader } from './shaders/sdfRaymarch.wgsl.js';

@@ -4,7 +4,7 @@
  * and emitting custom WGSL scene shaders.
  */
 
-import { SDFPrimitive, CSGOperationType } from '../types';
+import { SDFPrimitive, CSGOperationType } from '../types/index.js';
 
 export interface SceneNode {
   id: string;
@@ -57,7 +57,7 @@ export class SDFScene {
         r = (p.majorRadius ?? 1.0) + (p.minorRadius ?? 0.25);
       }
 
-      const [px, py, pz] = p.position ?? [0, 0, 0];
+      const [px, py, pz] = p.position ?? (p.type === 'sphere' ? p.center : undefined) ?? [0, 0, 0];
       minX = Math.min(minX, px - r);
       minY = Math.min(minY, py - r);
       minZ = Math.min(minZ, pz - r);

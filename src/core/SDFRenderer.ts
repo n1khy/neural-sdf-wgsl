@@ -4,11 +4,11 @@
  * and zero-copy rendering to canvas or offscreen storage textures.
  */
 
-import { CameraUniforms } from '../types';
-import { sdfPrimitivesShader } from '../shaders/sdfPrimitives.wgsl';
-import { sdfOperatorsShader } from '../shaders/sdfOperators.wgsl';
-import { sdfNormalsShader } from '../shaders/sdfNormals.wgsl';
-import { sdfRaymarchShader } from '../shaders/sdfRaymarch.wgsl';
+import { CameraUniforms } from '../types/index.js';
+import { sdfPrimitivesShader } from '../shaders/sdfPrimitives.wgsl.js';
+import { sdfOperatorsShader } from '../shaders/sdfOperators.wgsl.js';
+import { sdfNormalsShader } from '../shaders/sdfNormals.wgsl.js';
+import { sdfRaymarchShader } from '../shaders/sdfRaymarch.wgsl.js';
 
 export class SDFRenderer {
   private device: GPUDevice | null = null;
@@ -49,10 +49,10 @@ export class SDFRenderer {
       },
     });
 
-    // Camera Uniform Buffer: 128 bytes (aligned to 16 bytes)
+    // Camera Uniform Buffer: 64 bytes (aligned to 16 bytes)
     this.cameraUniformBuffer = device.createBuffer({
       label: 'Camera Uniforms',
-      size: 160,
+      size: 64,
       usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
     });
 
@@ -94,7 +94,7 @@ export class SDFRenderer {
   public render(uniforms: Partial<CameraUniforms> = {}): void {
     if (!this.device || !this.pipeline || !this.bindGroup || !this.cameraUniformBuffer) return;
 
-    const data = new ArrayBuffer(160);
+    const data = new ArrayBuffer(64);
     const floatView = new Float32Array(data);
     const uintView = new Uint32Array(data);
 

@@ -1,6 +1,0 @@
-services:
-  neural-sdf-wgsl:
-    build: .
-    container_name: neural-sdf-wgsl-dev
-    volumes:
-      - .:/app
